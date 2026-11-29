@@ -5,48 +5,48 @@
       "description_en": "Supreme Court of Canada",
       "description_fr": "Cour suprême du Canada",
       "earliest_document_date": "1877-01-15",
-      "latest_document_date": "2026-11-20",
-      "number_of_documents": 10902
+      "latest_document_date": "2026-11-27",
+      "number_of_documents": 10903
     },
     {
       "dataset": "FCA",
       "description_en": "Federal Court of Appeal",
       "description_fr": "Cour d'appel fédérale",
       "earliest_document_date": "2001-02-01",
-      "latest_document_date": "2026-11-19",
-      "number_of_documents": 7846
+      "latest_document_date": "2026-11-26",
+      "number_of_documents": 7852
     },
     {
       "dataset": "BCCA",
       "description_en": "British Columbia Court of Appeal",
       "description_fr": "Cour d'appel de la Colombie-Britannique",
       "earliest_document_date": "1999-01-04",
-      "latest_document_date": "2026-11-20",
-      "number_of_documents": 14790
+      "latest_document_date": "2026-11-27",
+      "number_of_documents": 14801
     },
     {
       "dataset": "ONCA",
       "description_en": "Ontario Court of Appeal",
       "description_fr": "Cour d'appel de l'Ontario",
       "earliest_document_date": "1998-06-08",
-      "latest_document_date": "2026-11-20",
-      "number_of_documents": 24331
+      "latest_document_date": "2026-11-27",
+      "number_of_documents": 24356
     },
     {
       "dataset": "NSCA",
       "description_en": "Nova Scotia Court of Appeal",
       "description_fr": "Cour d'appel de la Nouvelle-Écosse",
       "earliest_document_date": "1993-01-04",
-      "latest_document_date": "2026-11-17",
-      "number_of_documents": 4763
+      "latest_document_date": "2026-11-26",
+      "number_of_documents": 4766
     },
     {
       "dataset": "NLCA",
       "description_en": "Court of Appeal of Newfoundland and Labrador",
       "description_fr": "Cour d'appel de Terre-Neuve-et-Labrador",
       "earliest_document_date": "2009-02-10",
-      "latest_document_date": "2026-11-16",
-      "number_of_documents": 987
+      "latest_document_date": "2026-11-25",
+      "number_of_documents": 988
     },
     {
       "dataset": "YKCA",
@@ -61,16 +61,16 @@
       "description_en": "Federal Court",
       "description_fr": "Cour fédérale",
       "earliest_document_date": "2001-02-01",
-      "latest_document_date": "2026-11-20",
-      "number_of_documents": 36195
+      "latest_document_date": "2026-11-26",
+      "number_of_documents": 36233
     },
     {
       "dataset": "TCC",
       "description_en": "Tax Court of Canada",
       "description_fr": "Cour canadienne de l'impôt",
       "earliest_document_date": "2003-01-21",
-      "latest_document_date": "2026-11-17",
-      "number_of_documents": 8154
+      "latest_document_date": "2026-11-25",
+      "number_of_documents": 8159
     },
     {
       "dataset": "CMAC",
@@ -85,16 +85,16 @@
       "description_en": "Supreme Court of British Columbia",
       "description_fr": "Cour suprême de la Colombie-Britannique",
       "earliest_document_date": "2000-01-04",
-      "latest_document_date": "2026-11-19",
-      "number_of_documents": 52663
+      "latest_document_date": "2026-11-27",
+      "number_of_documents": 52693
     },
     {
       "dataset": "NSSC",
       "description_en": "Nova Scotia Supreme Court",
       "description_fr": "Cour suprême de la Nouvelle-Écosse",
       "earliest_document_date": "2001-01-04",
-      "latest_document_date": "2026-11-25",
-      "number_of_documents": 9322
+      "latest_document_date": "2026-11-26",
+      "number_of_documents": 9326
     },
     {
       "dataset": "NSPC",
@@ -125,32 +125,32 @@
       "description_en": "Canada Agricultural Review Tribunal",
       "description_fr": "Commission de révision agricole du Canada",
       "earliest_document_date": "2010-01-15",
-      "latest_document_date": "2026-11-02",
-      "number_of_documents": 536
+      "latest_document_date": "2026-11-16",
+      "number_of_documents": 539
     },
     {
       "dataset": "CHRT",
       "description_en": "Canadian Human Rights Tribunal",
       "description_fr": "Tribunal canadien des droits de la personne",
       "earliest_document_date": "2003-01-10",
-      "latest_document_date": "2026-11-05",
-      "number_of_documents": 1223
+      "latest_document_date": "2026-11-06",
+      "number_of_documents": 1226
     },
     {
       "dataset": "CIRB",
       "description_en": "Canada Industrial Relations Board",
       "description_fr": "Conseil canadien des relations industrielles",
       "earliest_document_date": "1995-12-08",
-      "latest_document_date": "2026-09-03",
-      "number_of_documents": 1207
+      "latest_document_date": "2026-10-15",
+      "number_of_documents": 1209
     },
     {
       "dataset": "CITT",
       "description_en": "Canadian International Trade Tribunal",
       "description_fr": "Tribunal canadien du commerce extérieur",
       "earliest_document_date": "1984-11-07",
-      "latest_document_date": "2026-11-17",
-      "number_of_documents": 5382
+      "latest_document_date": "2026-11-26",
+      "number_of_documents": 5385
     },
     {
       "dataset": "CT",
@@ -165,8 +165,8 @@
       "description_en": "Federal Public Sector Labour Relations and Employment Board",
       "description_fr": "Conseil des relations de travail et de l'emploi dans la fonction publique fédérale",
       "earliest_document_date": "2003-01-03",
-      "latest_document_date": "2026-10-08",
-      "number_of_documents": 3495
+      "latest_document_date": "2026-10-09",
+      "number_of_documents": 3498
     },
     {
       "dataset": "OHSTC",
@@ -182,7 +182,7 @@
       "description_fr": "Commissaire à l'information du Canada",
       "earliest_document_date": "2019-08-26",
       "latest_document_date": "2026-10-09",
-      "number_of_documents": 349
+      "number_of_documents": 350
     },
     {
       "dataset": "PSDPT",
@@ -229,8 +229,8 @@
       "description_en": "Social Security Tribunal",
       "description_fr": "Tribunal de la sécurité sociale",
       "earliest_document_date": "2013-03-08",
-      "latest_document_date": "2026-11-04",
-      "number_of_documents": 18100
+      "latest_document_date": "2026-11-13",
+      "number_of_documents": 18118
     },
     {
       "dataset": "TATC",
@@ -253,8 +253,8 @@
       "description_en": "Animal Care Review Board (Ontario)",
       "description_fr": "Commission d’étude des soins aux animaux (Ontario)",
       "earliest_document_date": "2026-06-23",
-      "latest_document_date": "2026-11-19",
-      "number_of_documents": 29
+      "latest_document_date": "2026-11-26",
+      "number_of_documents": 30
     },
     {
       "dataset": "ONARB",
@@ -293,16 +293,16 @@
       "description_en": "Human Rights Tribunal of Ontario",
       "description_fr": "Tribunal des droits de la personne de l’Ontario",
       "earliest_document_date": "2026-06-06",
-      "latest_document_date": "2026-11-13",
-      "number_of_documents": 750
+      "latest_document_date": "2026-11-20",
+      "number_of_documents": 789
     },
     {
       "dataset": "ONLAT",
       "description_en": "Licence Appeal Tribunal (Ontario)",
       "description_fr": "Tribunal d’appel en matière de permis (Ontario)",
       "earliest_document_date": "2026-05-11",
-      "latest_document_date": "2026-11-20",
-      "number_of_documents": 760
+      "latest_document_date": "2026-11-27",
+      "number_of_documents": 762
     },
     {
       "dataset": "ONLTB",
@@ -321,20 +321,28 @@
       "number_of_documents": 2290
     },
     {
+      "dataset": "ONSET",
+      "description_en": "Ontario Special Education (English) Tribunal",
+      "description_fr": "Tribunal de l’éducation spécialisée de l’Ontario (anglais)",
+      "earliest_document_date": "2026-11-24",
+      "latest_document_date": "2026-11-24",
+      "number_of_documents": 1
+    },
+    {
       "dataset": "ONLSTH",
       "description_en": "Law Society Tribunal, Hearing Division (Ontario)",
       "description_fr": "Tribunal du Barreau, Section de première instance (Ontario)",
       "earliest_document_date": "2016-07-25",
-      "latest_document_date": "2026-11-19",
-      "number_of_documents": 1725
+      "latest_document_date": "2026-11-25",
+      "number_of_documents": 1768
     },
     {
       "dataset": "ONLSTA",
       "description_en": "Law Society Tribunal, Appeal Division (Ontario)",
       "description_fr": "Tribunal du Barreau, Section d’appel (Ontario)",
       "earliest_document_date": "2016-07-26",
-      "latest_document_date": "2026-11-03",
-      "number_of_documents": 248
+      "latest_document_date": "2026-11-25",
+      "number_of_documents": 252
     },
     {
       "dataset": "ONASLPDT",
@@ -361,6 +369,14 @@
       "number_of_documents": 1
     },
     {
+      "dataset": "ONOTDT",
+      "description_en": "Ontario Occupational Therapists Discipline Tribunal",
+      "description_fr": "Tribunal de discipline des ergothérapeutes de l’Ontario",
+      "earliest_document_date": "2026-11-24",
+      "latest_document_date": "2026-11-24",
+      "number_of_documents": 1
+    },
+    {
       "dataset": "ONMRITDT",
       "description_en": "Ontario Medical Radiation and Imaging Technologists Discipline Tribunal",
       "description_fr": "Tribunal de discipline des technologues en radiation médicale et en imagerie médicale de l’Ontario",
@@ -381,16 +397,16 @@
       "description_en": "Ontario Physicians and Surgeons Discipline Tribunal",
       "description_fr": "Tribunal de discipline des médecins et chirurgiens de l’Ontario",
       "earliest_document_date": "2025-11-27",
-      "latest_document_date": "2026-11-06",
-      "number_of_documents": 18
+      "latest_document_date": "2026-11-25",
+      "number_of_documents": 19
     },
     {
       "dataset": "ONRPDT",
       "description_en": "Ontario Registered Psychotherapists Discipline Tribunal",
       "description_fr": "Tribunal de discipline des psychothérapeutes autorisés de l’Ontario",
       "earliest_document_date": "2026-06-19",
-      "latest_document_date": "2026-09-14",
-      "number_of_documents": 4
+      "latest_document_date": "2026-11-24",
+      "number_of_documents": 5
     }
   ]
 }

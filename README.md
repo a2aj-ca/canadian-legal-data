@@ -1,6 +1,6 @@
 # A2AJ Canadian Legal Data
 
-Last updated: 2026-11-22
+Last updated: 2026-11-29
 
 Maintainer: [Access to Algorithmic Justice (A2AJ)](https://a2aj.ca)
 
@@ -42,73 +42,75 @@ below for details.
 
 ## Dataset Coverage
 
-### Court Decisions (294,303 cases)
+### Court Decisions (294,553 cases)
 
 | Code   | Court / Tribunal                         | Coverage Period            | Cases   |
 |--------|------------------------------------------|----------------------------|---------|
-| SCC    | Supreme Court of Canada                  | 1877-01-15 – 2026-11-20 | 10,902 |
-| FCA    | Federal Court of Appeal                  | 2001-02-01 – 2026-11-19 | 7,846 |
-| BCCA   | British Columbia Court of Appeal         | 1999-01-04 – 2026-11-20 | 14,790 |
-| ONCA   | Ontario Court of Appeal                  | 1998-06-08 – 2026-11-20 | 24,331 |
-| NSCA   | Nova Scotia Court of Appeal              | 1993-01-04 – 2026-11-17 | 4,763 |
-| NLCA   | Court of Appeal of Newfoundland and Labrador | 2009-02-10 – 2026-11-16 | 987 |
+| SCC    | Supreme Court of Canada                  | 1877-01-15 – 2026-11-27 | 10,903 |
+| FCA    | Federal Court of Appeal                  | 2001-02-01 – 2026-11-26 | 7,852 |
+| BCCA   | British Columbia Court of Appeal         | 1999-01-04 – 2026-11-27 | 14,801 |
+| ONCA   | Ontario Court of Appeal                  | 1998-06-08 – 2026-11-27 | 24,356 |
+| NSCA   | Nova Scotia Court of Appeal              | 1993-01-04 – 2026-11-26 | 4,766 |
+| NLCA   | Court of Appeal of Newfoundland and Labrador | 2009-02-10 – 2026-11-25 | 988 |
 | YKCA   | Yukon Court of Appeal                    | 2000-05-15 – 2026-10-09 | 282 |
-| FC     | Federal Court                            | 2001-02-01 – 2026-11-20 | 36,195 |
-| TCC    | Tax Court of Canada                      | 2003-01-21 – 2026-11-17 | 8,154 |
+| FC     | Federal Court                            | 2001-02-01 – 2026-11-26 | 36,233 |
+| TCC    | Tax Court of Canada                      | 2003-01-21 – 2026-11-25 | 8,159 |
 | CMAC   | Court Martial Appeal Court               | 2001-01-19 – 2026-10-29 | 157 |
-| BCSC   | Supreme Court of British Columbia        | 2000-01-04 – 2026-11-19 | 52,663 |
-| NSSC   | Nova Scotia Supreme Court                | 2001-01-04 – 2026-11-25 | 9,322 |
+| BCSC   | Supreme Court of British Columbia        | 2000-01-04 – 2026-11-27 | 52,693 |
+| NSSC   | Nova Scotia Supreme Court                | 2001-01-04 – 2026-11-26 | 9,326 |
 | NSPC   | Nova Scotia Provincial Court             | 2001-01-15 – 2026-10-14 | 1,627 |
 | NSFC   | Nova Scotia Family Court                 | 2001-02-02 – 2023-11-06 | 323 |
 | NSSM   | Nova Scotia Small Claims Court           | 2001-08-30 – 2026-10-06 | 1,680 |
-| CART   | Canada Agricultural Review Tribunal      | 2010-01-15 – 2026-11-02 | 536 |
-| CHRT   | Canadian Human Rights Tribunal           | 2003-01-10 – 2026-11-05 | 1,223 |
-| CIRB   | Canada Industrial Relations Board        | 1995-12-08 – 2026-09-03 | 1,207 |
-| CITT   | Canadian International Trade Tribunal    | 1984-11-07 – 2026-11-17 | 5,382 |
+| CART   | Canada Agricultural Review Tribunal      | 2010-01-15 – 2026-11-16 | 539 |
+| CHRT   | Canadian Human Rights Tribunal           | 2003-01-10 – 2026-11-06 | 1,226 |
+| CIRB   | Canada Industrial Relations Board        | 1995-12-08 – 2026-10-15 | 1,209 |
+| CITT   | Canadian International Trade Tribunal    | 1984-11-07 – 2026-11-26 | 5,385 |
 | CT     | Competition Tribunal                     | 2000-02-17 – 2026-08-26 | 645 |
-| FPSLREB | Federal Public Sector Labour Relations and Employment Board | 2003-01-03 – 2026-10-08 | 3,495 |
+| FPSLREB | Federal Public Sector Labour Relations and Employment Board | 2003-01-03 – 2026-10-09 | 3,498 |
 | OHSTC  | Occupational Health and Safety Tribunal Canada | 1992-01-09 – 2025-03-06 | 811 |
-| OIC    | Information Commissioner of Canada       | 2019-08-26 – 2026-10-09 | 349 |
+| OIC    | Information Commissioner of Canada       | 2019-08-26 – 2026-10-09 | 350 |
 | PSDPT  | Public Service Disclosure Protection Tribunal | 2011-06-10 – 2026-10-06 | 33 |
 | RAD    | Refugee Appeal Division (IRB)            | 2013-02-19 – 2025-10-23 | 14,216 |
 | RPD    | Refugee Protection Division (IRB)        | 2002-07-16 – 2020-12-14 | 6,729 |
 | RLLR   | Refugee Law Lab Reporter (RPD, IRB)      | 2019-01-07 – 2024-12-18 | 1,044 |
 | SCT    | Specific Claims Tribunal Canada          | 2012-07-04 – 2025-07-25 | 44 |
-| SST    | Social Security Tribunal                 | 2013-03-08 – 2026-11-04 | 18,100 |
+| SST    | Social Security Tribunal                 | 2013-03-08 – 2026-11-13 | 18,118 |
 | TATC   | Transportation Appeal Tribunal of Canada | 2007-01-15 – 2026-08-12 | 543 |
 | TMOB   | Trademarks Opposition Board              | 2010-01-04 – 2026-09-16 | 3,747 |
-| ONACRB | Animal Care Review Board (Ontario)       | 2026-06-23 – 2026-11-19 | 29 |
+| ONACRB | Animal Care Review Board (Ontario)       | 2026-06-23 – 2026-11-26 | 30 |
 | ONARB  | Assessment Review Board (Ontario)        | 2025-07-30 – 2026-11-13 | 44 |
 | ONCFSRB | Child and Family Services Review Board (Ontario) | 2026-06-01 – 2026-09-23 | 52 |
 | ONCRB  | Custody Review Board (Ontario)           | 2026-02-03 – 2026-09-28 | 48 |
 | ONFSC  | Fire Safety Commission (Ontario)         | 2026-06-24 – 2026-10-26 | 8 |
-| ONHRTO | Human Rights Tribunal of Ontario         | 2026-06-06 – 2026-11-13 | 750 |
-| ONLAT  | Licence Appeal Tribunal (Ontario)        | 2026-05-11 – 2026-11-20 | 760 |
+| ONHRTO | Human Rights Tribunal of Ontario         | 2026-06-06 – 2026-11-20 | 789 |
+| ONLAT  | Licence Appeal Tribunal (Ontario)        | 2026-05-11 – 2026-11-27 | 762 |
 | ONLTB  | Landlord and Tenant Board (Ontario)      | 2025-01-08 – 2026-08-04 | 56,186 |
 | ONSBT  | Social Benefits Tribunal (Ontario)       | 2026-04-16 – 2026-09-15 | 2,290 |
-| ONLSTH | Law Society Tribunal, Hearing Division (Ontario) | 2016-07-25 – 2026-11-19 | 1,725 |
-| ONLSTA | Law Society Tribunal, Appeal Division (Ontario) | 2016-07-26 – 2026-11-03 | 248 |
+| ONSET  | Ontario Special Education (English) Tribunal | 2026-11-24 – 2026-11-24 | 1 |
+| ONLSTH | Law Society Tribunal, Hearing Division (Ontario) | 2016-07-25 – 2026-11-25 | 1,768 |
+| ONLSTA | Law Society Tribunal, Appeal Division (Ontario) | 2016-07-26 – 2026-11-25 | 252 |
 | ONASLPDT | Ontario Audiologists and Speech-Language Pathologists Discipline Tribunal | 2026-06-03 – 2026-06-03 | 3 |
 | ONCPDT | Ontario Chiropodists and Podiatrists Discipline Tribunal | 2026-04-23 – 2026-08-07 | 4 |
 | ONDDT  | Ontario Dietitians Discipline Tribunal   | 2026-10-15 – 2026-10-15 | 1 |
+| ONOTDT | Ontario Occupational Therapists Discipline Tribunal | 2026-11-24 – 2026-11-24 | 1 |
 | ONMRITDT | Ontario Medical Radiation and Imaging Technologists Discipline Tribunal | 2026-04-13 – 2026-11-18 | 3 |
 | ONPDT  | Ontario Physiotherapists Discipline Tribunal | 2026-05-22 – 2026-10-21 | 4 |
-| ONPSDT | Ontario Physicians and Surgeons Discipline Tribunal | 2025-11-27 – 2026-11-06 | 18 |
-| ONRPDT | Ontario Registered Psychotherapists Discipline Tribunal | 2026-06-19 – 2026-09-14 | 4 |
+| ONPSDT | Ontario Physicians and Surgeons Discipline Tribunal | 2025-11-27 – 2026-11-25 | 19 |
+| ONRPDT | Ontario Registered Psychotherapists Discipline Tribunal | 2026-06-19 – 2026-11-24 | 5 |
 
-### Legislation & Regulations (26,419 documents)
+### Legislation & Regulations (26,421 documents)
 
 | Code            | Type                      | Coverage Period            | Documents |
 |-----------------|---------------------------|----------------------------|-----------|
 | LEGISLATION-FED | Federal Statutes          | 1870-05-12 – 2026-10-29 | 971 |
 | REGULATIONS-FED | Federal Regulations       | 1945-12-21 – 2026-11-04 | 4,901 |
-| LEGISLATION-ON  | Ontario Legislation       | 1986-07-28 – 2026-11-15 | 856 |
-| REGULATIONS-ON  | Ontario Regulations       | 1990-12-31 – 2026-11-20 | 2,224 |
+| LEGISLATION-ON  | Ontario Legislation       | 1986-07-28 – 2026-11-23 | 856 |
+| REGULATIONS-ON  | Ontario Regulations       | 1990-12-31 – 2026-11-26 | 2,227 |
 | LEGISLATION-BC  | British Columbia Legislation | 1924-12-19 – 2026-05-28 | 572 |
 | REGULATIONS-BC  | British Columbia Regulations | 1968-01-01 – 2026-09-08 | 1,477 |
 | LEGISLATION-AB  | Alberta Legislation       | 2002-01-01 – 2026-10-01 | 442 |
-| REGULATIONS-AB  | Alberta Regulations       | 1969-02-11 – 2026-11-04 | 928 |
-| LEGISLATION-NS  | Nova Scotia Legislation   | 1900-01-01 – 2026-01-01 | 626 |
+| REGULATIONS-AB  | Alberta Regulations       | 1969-02-11 – 2026-11-19 | 928 |
+| LEGISLATION-NS  | Nova Scotia Legislation   | 1900-01-01 – 2026-01-01 | 627 |
 | REGULATIONS-NS  | Nova Scotia Regulations   | 1913-09-08 – 2026-10-08 | 1,393 |
 | LEGISLATION-YT  | Yukon Legislation         | 2000-01-01 – 2026-01-01 | 279 |
 | REGULATIONS-YT  | Yukon Regulations         | 1957-08-01 – 2027-03-01 | 1,355 |
@@ -117,10 +119,10 @@ below for details.
 | LEGISLATION-NB  | New Brunswick Legislation | 1973-01-01 – 2026-06-12 | 422 |
 | REGULATIONS-NB  | New Brunswick Regulations | 1980-10-30 – 2026-11-18 | 677 |
 | LEGISLATION-NL  | Newfoundland and Labrador Legislation | 1957-06-12 – 2025-03-18 | 402 |
-| REGULATIONS-NL  | Newfoundland and Labrador Regulations | 1986-01-01 – 2026-11-06 | 1,666 |
+| REGULATIONS-NL  | Newfoundland and Labrador Regulations | 1986-01-01 – 2026-11-20 | 1,667 |
 | LEGISLATION-NT  | Northwest Territories Legislation | 1988-01-01 – 2024-01-01 | 239 |
 | REGULATIONS-NT  | Northwest Territories Regulations | 1990-01-01 – 2026-08-21 | 563 |
-| LEGISLATION-SK  | Saskatchewan Legislation  | 1954-12-20 – 2026-10-01 | 506 |
+| LEGISLATION-SK  | Saskatchewan Legislation  | 1954-12-20 – 2026-10-01 | 503 |
 | REGULATIONS-SK  | Saskatchewan Regulations  | 1943-12-06 – 2026-10-20 | 670 |
 | LEGISLATION-PE  | Prince Edward Island Legislation | 2003-11-01 – 2026-07-23 | 341 |
 | REGULATIONS-PE  | Prince Edward Island Regulations | 2002-12-31 – 2026-10-24 | 396 |
