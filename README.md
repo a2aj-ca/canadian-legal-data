@@ -1,6 +1,6 @@
 # A2AJ Canadian Legal Data
 
-Last updated: 2026-11-29
+Last updated: 2026-12-06
 
 Maintainer: [Access to Algorithmic Justice (A2AJ)](https://a2aj.ca)
 
@@ -42,31 +42,31 @@ below for details.
 
 ## Dataset Coverage
 
-### Court Decisions (294,553 cases)
+### Court Decisions (294,955 cases)
 
 | Code   | Court / Tribunal                         | Coverage Period            | Cases   |
 |--------|------------------------------------------|----------------------------|---------|
-| SCC    | Supreme Court of Canada                  | 1877-01-15 – 2026-11-27 | 10,903 |
-| FCA    | Federal Court of Appeal                  | 2001-02-01 – 2026-11-26 | 7,852 |
-| BCCA   | British Columbia Court of Appeal         | 1999-01-04 – 2026-11-27 | 14,801 |
-| ONCA   | Ontario Court of Appeal                  | 1998-06-08 – 2026-11-27 | 24,356 |
-| NSCA   | Nova Scotia Court of Appeal              | 1993-01-04 – 2026-11-26 | 4,766 |
-| NLCA   | Court of Appeal of Newfoundland and Labrador | 2009-02-10 – 2026-11-25 | 988 |
-| YKCA   | Yukon Court of Appeal                    | 2000-05-15 – 2026-10-09 | 282 |
-| FC     | Federal Court                            | 2001-02-01 – 2026-11-26 | 36,233 |
-| TCC    | Tax Court of Canada                      | 2003-01-21 – 2026-11-25 | 8,159 |
+| SCC    | Supreme Court of Canada                  | 1877-01-15 – 2026-12-02 | 10,905 |
+| FCA    | Federal Court of Appeal                  | 2001-02-01 – 2026-12-04 | 7,860 |
+| BCCA   | British Columbia Court of Appeal         | 1999-01-04 – 2026-12-04 | 14,818 |
+| ONCA   | Ontario Court of Appeal                  | 1998-06-08 – 2026-12-04 | 24,381 |
+| NSCA   | Nova Scotia Court of Appeal              | 1993-01-04 – 2026-12-03 | 4,768 |
+| NLCA   | Court of Appeal of Newfoundland and Labrador | 2009-02-10 – 2026-11-30 | 989 |
+| YKCA   | Yukon Court of Appeal                    | 2000-05-15 – 2026-12-02 | 283 |
+| FC     | Federal Court                            | 2001-02-01 – 2026-12-04 | 36,267 |
+| TCC    | Tax Court of Canada                      | 2003-01-21 – 2026-12-01 | 8,167 |
 | CMAC   | Court Martial Appeal Court               | 2001-01-19 – 2026-10-29 | 157 |
-| BCSC   | Supreme Court of British Columbia        | 2000-01-04 – 2026-11-27 | 52,693 |
-| NSSC   | Nova Scotia Supreme Court                | 2001-01-04 – 2026-11-26 | 9,326 |
-| NSPC   | Nova Scotia Provincial Court             | 2001-01-15 – 2026-10-14 | 1,627 |
+| BCSC   | Supreme Court of British Columbia        | 2000-01-04 – 2026-12-04 | 52,724 |
+| NSSC   | Nova Scotia Supreme Court                | 2001-01-04 – 2026-12-03 | 9,333 |
+| NSPC   | Nova Scotia Provincial Court             | 2001-01-15 – 2026-12-03 | 1,632 |
 | NSFC   | Nova Scotia Family Court                 | 2001-02-02 – 2023-11-06 | 323 |
 | NSSM   | Nova Scotia Small Claims Court           | 2001-08-30 – 2026-10-06 | 1,680 |
-| CART   | Canada Agricultural Review Tribunal      | 2010-01-15 – 2026-11-16 | 539 |
-| CHRT   | Canadian Human Rights Tribunal           | 2003-01-10 – 2026-11-06 | 1,226 |
-| CIRB   | Canada Industrial Relations Board        | 1995-12-08 – 2026-10-15 | 1,209 |
-| CITT   | Canadian International Trade Tribunal    | 1984-11-07 – 2026-11-26 | 5,385 |
+| CART   | Canada Agricultural Review Tribunal      | 2010-01-15 – 2026-11-17 | 540 |
+| CHRT   | Canadian Human Rights Tribunal           | 2003-01-10 – 2026-11-13 | 1,228 |
+| CIRB   | Canada Industrial Relations Board        | 1995-12-08 – 2026-10-15 | 1,210 |
+| CITT   | Canadian International Trade Tribunal    | 1984-11-07 – 2026-12-01 | 5,387 |
 | CT     | Competition Tribunal                     | 2000-02-17 – 2026-08-26 | 645 |
-| FPSLREB | Federal Public Sector Labour Relations and Employment Board | 2003-01-03 – 2026-10-09 | 3,498 |
+| FPSLREB | Federal Public Sector Labour Relations and Employment Board | 2003-01-03 – 2026-10-09 | 3,504 |
 | OHSTC  | Occupational Health and Safety Tribunal Canada | 1992-01-09 – 2025-03-06 | 811 |
 | OIC    | Information Commissioner of Canada       | 2019-08-26 – 2026-10-09 | 350 |
 | PSDPT  | Public Service Disclosure Protection Tribunal | 2011-06-10 – 2026-10-06 | 33 |
@@ -74,28 +74,28 @@ below for details.
 | RPD    | Refugee Protection Division (IRB)        | 2002-07-16 – 2020-12-14 | 6,729 |
 | RLLR   | Refugee Law Lab Reporter (RPD, IRB)      | 2019-01-07 – 2024-12-18 | 1,044 |
 | SCT    | Specific Claims Tribunal Canada          | 2012-07-04 – 2025-07-25 | 44 |
-| SST    | Social Security Tribunal                 | 2013-03-08 – 2026-11-13 | 18,118 |
-| TATC   | Transportation Appeal Tribunal of Canada | 2007-01-15 – 2026-08-12 | 543 |
+| SST    | Social Security Tribunal                 | 2013-03-08 – 2026-11-18 | 18,137 |
+| TATC   | Transportation Appeal Tribunal of Canada | 2007-01-15 – 2026-10-19 | 544 |
 | TMOB   | Trademarks Opposition Board              | 2010-01-04 – 2026-09-16 | 3,747 |
-| ONACRB | Animal Care Review Board (Ontario)       | 2026-06-23 – 2026-11-26 | 30 |
+| ONACRB | Animal Care Review Board (Ontario)       | 2026-06-23 – 2026-12-02 | 31 |
 | ONARB  | Assessment Review Board (Ontario)        | 2025-07-30 – 2026-11-13 | 44 |
 | ONCFSRB | Child and Family Services Review Board (Ontario) | 2026-06-01 – 2026-09-23 | 52 |
 | ONCRB  | Custody Review Board (Ontario)           | 2026-02-03 – 2026-09-28 | 48 |
-| ONFSC  | Fire Safety Commission (Ontario)         | 2026-06-24 – 2026-10-26 | 8 |
-| ONHRTO | Human Rights Tribunal of Ontario         | 2026-06-06 – 2026-11-20 | 789 |
-| ONLAT  | Licence Appeal Tribunal (Ontario)        | 2026-05-11 – 2026-11-27 | 762 |
+| ONFSC  | Fire Safety Commission (Ontario)         | 2026-06-24 – 2026-11-30 | 9 |
+| ONHRTO | Human Rights Tribunal of Ontario         | 2026-06-06 – 2026-11-27 | 834 |
+| ONLAT  | Licence Appeal Tribunal (Ontario)        | 2026-05-11 – 2026-12-03 | 833 |
 | ONLTB  | Landlord and Tenant Board (Ontario)      | 2025-01-08 – 2026-08-04 | 56,186 |
-| ONSBT  | Social Benefits Tribunal (Ontario)       | 2026-04-16 – 2026-09-15 | 2,290 |
+| ONSBT  | Social Benefits Tribunal (Ontario)       | 2026-04-16 – 2026-09-21 | 2,390 |
 | ONSET  | Ontario Special Education (English) Tribunal | 2026-11-24 – 2026-11-24 | 1 |
-| ONLSTH | Law Society Tribunal, Hearing Division (Ontario) | 2016-07-25 – 2026-11-25 | 1,768 |
-| ONLSTA | Law Society Tribunal, Appeal Division (Ontario) | 2016-07-26 – 2026-11-25 | 252 |
+| ONLSTH | Law Society Tribunal, Hearing Division (Ontario) | 2016-07-25 – 2026-12-04 | 1,775 |
+| ONLSTA | Law Society Tribunal, Appeal Division (Ontario) | 2016-07-26 – 2026-12-03 | 254 |
 | ONASLPDT | Ontario Audiologists and Speech-Language Pathologists Discipline Tribunal | 2026-06-03 – 2026-06-03 | 3 |
 | ONCPDT | Ontario Chiropodists and Podiatrists Discipline Tribunal | 2026-04-23 – 2026-08-07 | 4 |
 | ONDDT  | Ontario Dietitians Discipline Tribunal   | 2026-10-15 – 2026-10-15 | 1 |
 | ONOTDT | Ontario Occupational Therapists Discipline Tribunal | 2026-11-24 – 2026-11-24 | 1 |
 | ONMRITDT | Ontario Medical Radiation and Imaging Technologists Discipline Tribunal | 2026-04-13 – 2026-11-18 | 3 |
 | ONPDT  | Ontario Physiotherapists Discipline Tribunal | 2026-05-22 – 2026-10-21 | 4 |
-| ONPSDT | Ontario Physicians and Surgeons Discipline Tribunal | 2025-11-27 – 2026-11-25 | 19 |
+| ONPSDT | Ontario Physicians and Surgeons Discipline Tribunal | 2025-11-27 – 2026-12-02 | 21 |
 | ONRPDT | Ontario Registered Psychotherapists Discipline Tribunal | 2026-06-19 – 2026-11-24 | 5 |
 
 ### Legislation & Regulations (26,421 documents)
